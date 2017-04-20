@@ -1,8 +1,6 @@
-Welcome to the gtkshutdown wiki!
-
 # Failed run on:
 
-#### Xubuntu 16.04.1
+#### Xubuntu 16.04.2 LTS
 (gtkshutdown:2265): Gtk-CRITICAL **: gtk_widget_show: assertion `GTK_IS_WIDGET (widget)' failed
 
 _NOTE: Arch XFCE did run gtkshutdown without problems. GNOME DE was installed before XFCE_
